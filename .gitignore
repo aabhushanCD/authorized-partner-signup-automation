@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Local environment (never commit real credentials)
+.env
+.env.local
+.env.*.local
+
+# Generated working files (final deliverables live in the project root)
+artifacts/
+test-results/
+playwright-report/
+*.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
